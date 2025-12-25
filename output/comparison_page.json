@@ -1,0 +1,49 @@
+{
+  "title": "Product Comparison: GlowBoost Vitamin C Serum vs. DullSkin Generic Serum",
+  "competitor_name": "DullSkin Generic Serum",
+  "comparison_table": [
+    {
+      "feature": "Vitamin C Concentration",
+      "our_product": "10% Vitamin C",
+      "competitor_product": "5% Vitamin C",
+      "winner": "Us"
+    },
+    {
+      "feature": "Suitable for Skin Type",
+      "our_product": "All skin types",
+      "competitor_product": "Oily only",
+      "winner": "Us"
+    },
+    {
+      "feature": "Key Ingredients",
+      "our_product": "Vitamin C, Hyaluronic Acid, Aloe Vera",
+      "competitor_product": "Vitamin C, Water, Alcohol",
+      "winner": "Us"
+    },
+    {
+      "feature": "Benefits",
+      "our_product": "Hydration, Brightening, Anti-aging",
+      "competitor_product": "Basic hydration",
+      "winner": "Us"
+    },
+    {
+      "feature": "How to Use",
+      "our_product": "Apply 3-4 drops daily",
+      "competitor_product": "Apply 5 drops daily",
+      "winner": "Tie"
+    },
+    {
+      "feature": "Side Effects",
+      "our_product": "Minimal",
+      "competitor_product": "High chance of dryness",
+      "winner": "Us"
+    },
+    {
+      "feature": "Price",
+      "our_product": "\u20b9499",
+      "competitor_product": "\u20b9450",
+      "winner": "Them"
+    }
+  ],
+  "summary_verdict": "While the DullSkin Generic Serum is more budget-friendly, the GlowBoost Vitamin C Serum excels with a higher concentration of Vitamin C and a carefully curated ingredient list suitable for all skin types. It offers additional benefits such as anti-aging and enhanced brightening. Moreover, it poses minimal side effect risks, making it a comprehensive choice for skin care enthusiasts."
+}
